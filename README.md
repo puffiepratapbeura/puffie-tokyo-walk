@@ -2,7 +2,7 @@
 
 ## PHOTOREAL FIRST PERSON TOKYO. NO DOWNLOAD. JUST WALK IN.
 
-**Built by Puffie. [Play Puffie Tokyo Walk](https://puffie-tokyo-walk.vercel.app)**
+**Built by Puffie. Desi edition: Indian English UI with Hindi flavour only where it fits naturally. Aaram se ghoomo, chai break whenever you like. [Play Puffie Tokyo Walk](https://puffie-tokyo-walk.vercel.app)**
 
 Puffie Tokyo Walk is an ultra realistic, complex browser game that drops you into a living first person Tokyo. Explore the Taito ward on foot, by bicycle or by car, from Kaminarimon and Nakamise to Ueno Park, Yanaka and the Sumida riverfront. Walk into shops and homes, meet residents, ride the river path, change the light and weather, and keep finding small stories hidden in the streets.
 
@@ -11,7 +11,7 @@ Puffie Tokyo Walk is an ultra realistic, complex browser game that drops you int
 ## Why it hits different
 
 * **Photoreal first person Tokyo** with rich street detail, live window reflections, changing daylight, golden hour and night.
-* **A city you can use.** Open doors, enter homes and shops, sit down, take tea, buy flowers and talk with residents who remember your visit.
+* **A city you can use.** Open doors, enter homes and shops, sit down, take chai, buy flowers and talk with residents who remember your visit.
 * **More than walking.** Cycle anywhere, drive parked cars, race the Sumida Sprint and try the optional Impact mode.
 * **Living streets.** People, traffic, trains, birds, weather, rain, umbrellas and synthesized street sound.
 * **No install.** It runs in a modern browser with WebGL 2. Hardware acceleration is strongly recommended.
