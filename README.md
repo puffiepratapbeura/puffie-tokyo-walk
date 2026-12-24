@@ -2,7 +2,7 @@
 
 ## PHOTOREAL FIRST PERSON TOKYO. NO DOWNLOAD. JUST WALK IN.
 
-**[Play Puffie Tokyo Walk](https://puffie-tokyo-walk.vercel.app)**
+**Built by Puffie. [Play Puffie Tokyo Walk](https://puffie-tokyo-walk.vercel.app)**
 
 Puffie Tokyo Walk is an ultra realistic, complex browser game that drops you into a living first person Tokyo. Explore the Taito ward on foot, by bicycle or by car, from Kaminarimon and Nakamise to Ueno Park, Yanaka and the Sumida riverfront. Walk into shops and homes, meet residents, ride the river path, change the light and weather, and keep finding small stories hidden in the streets.
 
@@ -40,8 +40,8 @@ Built with Three.js and a standalone browser build. The playable ward includes m
 
 ## License
 
-Released under the [MIT License](LICENSE). The original LICENSE file and third party notices are preserved in this repository. See [NOTICE.md](NOTICE.md) for source and license notices.
+Released under the [MIT License](LICENSE). The LICENSE file and third party notices stay in place in this edition. See [NOTICE.md](NOTICE.md) for source and license notices.
 
 ---
 
-<sub>Credit: based on the open source Tokyo Walk project by idanhacm, used under the MIT License. Puffie edition maintained by puffiepratapbeura.</sub>
+<sub>Credit: Tokyo Walk by idanhacm, MIT License. Puffie edition by puffiepratapbeura.</sub>
